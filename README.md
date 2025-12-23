@@ -1,4 +1,4 @@
-# 👨‍💻 Projeto: Login Simples com React, Node e Tailwind
+# Projeto: Login Simples com React, Node e Tailwind
 
 ## Estrutura de Pastas
 
